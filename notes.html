@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>方糖 · 演化留言板</title>
+  <meta name="description" content="记录方糖在 V1.0 核心创作哲学之后，对简洁主义的新体悟、真实实验与理念升级。" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23F8F9FB'/%3E%3Crect x='4' y='4' width='56' height='56' rx='13' fill='none' stroke='%231B3FB5' stroke-opacity='0.42' stroke-width='2'/%3E%3Cpath d='M32 14L47.5 23V41L32 50L16.5 41V23L32 14Z' fill='none' stroke='%231B3FB5' stroke-width='3.2' stroke-linejoin='round'/%3E%3Cpath d='M32 32L47.5 23M32 32L16.5 23M32 32V50' fill='none' stroke='%231B3FB5' stroke-width='2.6' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body class="page-notes">
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <div class="header-brand-group">
+        <a href="./index.html" class="brand" aria-label="方糖的核心创作哲学 V1.0">
+          <svg class="brand-cube" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 2.75L20.25 7.5V16.5L12 21.25L3.75 16.5V7.5L12 2.75Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+            <path d="M12 12.25L20.25 7.5M12 12.25L3.75 7.5M12 12.25V21.25" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" />
+          </svg>
+          <span>方糖</span>
+        </a>
+
+        <nav class="page-switch" aria-label="页面切换">
+          <a href="./index.html" class="page-link">V1.0 核心宪章</a>
+          <a href="./notes.html" class="page-link is-current" aria-current="page" data-notes-nav-link>演化留言板</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="notes-opening">
+      <div class="container">
+        <div class="notes-masthead">
+          <h1 class="document-title">理念演化留言板</h1>
+          <p class="notes-subtitle">记录 V1.0 之后每一次对「简单」的新理解、真实实验与理念修正。标记为重要升级的条目，将沉淀为下一版宪章骨架。</p>
+        </div>
+
+        <form class="composer-panel" id="note-composer-form" novalidate>
+          <textarea
+            id="note-content"
+            class="composer-textarea"
+            rows="4"
+            placeholder="写下今天对「简单」的新理解、真实实验或理念修正……"
+            aria-label="写下新的理念演化记录"
+            required
+          ></textarea>
+
+          <div class="composer-controls">
+            <div class="composer-meta-row">
+              <div class="control-group">
+                <span class="control-label" id="composer-type-label">演化类型</span>
+                <div class="segmented-filter" role="radiogroup" aria-labelledby="composer-type-label" id="composer-type-group">
+                  <button type="button" role="radio" aria-checked="true" data-type="insight" class="filter-option is-active">新体悟</button>
+                  <button type="button" role="radio" aria-checked="false" data-type="experiment" class="filter-option">真实实验</button>
+                  <button type="button" role="radio" aria-checked="false" data-type="upgrade" class="filter-option">理念升级</button>
+                </div>
+              </div>
+
+              <div class="control-group">
+                <label class="control-label" for="note-chapter">关联章节</label>
+                <select id="note-chapter" class="clean-select">
+                  <option value="">不限章节</option>
+                  <option value="creed">一、核心信仰</option>
+                  <option value="layers">二、六个层次</option>
+                  <option value="theses">三、核心观点</option>
+                  <option value="brand">四、个人品牌</option>
+                  <option value="slogans">五、品牌口号</option>
+                  <option value="boundary">六、创作边界</option>
+                  <option value="manifesto">浓缩自白</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="composer-footer">
+              <label class="milestone-checkbox">
+                <input type="checkbox" id="note-milestone" />
+                <span>标记为重要升级（沉淀下一版宪章骨架）</span>
+              </label>
+
+              <div class="composer-submit-group">
+                <span class="shortcut-hint" aria-hidden="true">Cmd/Ctrl + Enter</span>
+                <button type="submit" class="primary-btn" id="composer-submit-btn">记录这一笔</button>
+              </div>
+            </div>
+          </div>
+
+          <p class="composer-status" id="composer-status" role="status" aria-live="polite" hidden></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="chapter chronicle-section" id="chronicle">
+      <div class="container">
+        <div class="chronicle-header">
+          <h2 class="chapter-heading">演化手记</h2>
+          <p class="chronicle-summary" id="chronicle-summary">正在读取记录</p>
+        </div>
+
+        <div class="notes-toolbar">
+          <div class="segmented-filter notes-filter-group" role="radiogroup" aria-label="按演化类型筛选" id="stream-type-filter">
+            <button type="button" role="radio" aria-checked="true" data-filter="all" class="filter-option is-active">全部记录</button>
+            <button type="button" role="radio" aria-checked="false" data-filter="milestone" class="filter-option">重要升级</button>
+            <button type="button" role="radio" aria-checked="false" data-filter="insight" class="filter-option">新体悟</button>
+            <button type="button" role="radio" aria-checked="false" data-filter="experiment" class="filter-option">真实实验</button>
+            <button type="button" role="radio" aria-checked="false" data-filter="upgrade" class="filter-option">理念升级</button>
+          </div>
+
+          <div class="toolbar-secondary">
+            <select id="filter-chapter" class="clean-select" aria-label="按关联章节筛选">
+              <option value="">全部章节</option>
+              <option value="creed">一、核心信仰</option>
+              <option value="layers">二、六个层次</option>
+              <option value="theses">三、核心观点</option>
+              <option value="brand">四、个人品牌</option>
+              <option value="slogans">五、品牌口号</option>
+              <option value="boundary">六、创作边界</option>
+              <option value="manifesto">浓缩自白</option>
+            </select>
+
+            <div class="segmented-filter" role="radiogroup" aria-label="按时间排序" id="stream-sort-group">
+              <button type="button" role="radio" aria-checked="true" data-sort="desc" class="filter-option is-active">最新在前</button>
+              <button type="button" role="radio" aria-checked="false" data-sort="asc" class="filter-option">从 V1.0 顺读</button>
+            </div>
+
+            <button type="button" class="text-action" id="export-markdown-btn">导出 Markdown</button>
+          </div>
+        </div>
+
+        <div class="chronicle-list" id="chronicle-list" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>方糖的理念演化录</p>
+      <p class="footer-meta">基于核心创作哲学 V1.0 持续迭代</p>
+    </div>
+  </footer>
+
+  <script src="./notes-store.js"></script>
+  <script src="./notes.js"></script>
+</body>
+</html>

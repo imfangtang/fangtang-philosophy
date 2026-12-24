@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>方糖 · 创作哲学</title>
+  <meta name="description" content="简单，是最好的。复杂留给自己，简单留给别人。方糖的核心创作哲学 V1.0。" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23F8F9FB'/%3E%3Crect x='4' y='4' width='56' height='56' rx='13' fill='none' stroke='%231B3FB5' stroke-opacity='0.42' stroke-width='2'/%3E%3Cpath d='M32 14L47.5 23V41L32 50L16.5 41V23L32 14Z' fill='none' stroke='%231B3FB5' stroke-width='3.2' stroke-linejoin='round'/%3E%3Cpath d='M32 32L47.5 23M32 32L16.5 23M32 32V50' fill='none' stroke='%231B3FB5' stroke-width='2.6' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body class="page-charter" data-reading-mode="full">
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <div class="header-brand-group">
+        <a href="#top" class="brand" aria-label="方糖的核心创作哲学 V1.0 回到顶部">
+          <svg class="brand-cube" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 2.75L20.25 7.5V16.5L12 21.25L3.75 16.5V7.5L12 2.75Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+            <path d="M12 12.25L20.25 7.5M12 12.25L3.75 7.5M12 12.25V21.25" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" />
+          </svg>
+          <span>方糖</span>
+        </a>
+
+        <nav class="page-switch" aria-label="页面切换">
+          <a href="./index.html" class="page-link is-current" aria-current="page">V1.0 核心宪章</a>
+          <a href="./notes.html" class="page-link" data-notes-nav-link>演化留言板</a>
+        </nav>
+      </div>
+
+      <nav class="site-nav" aria-label="章节导航">
+        <a href="#creed" class="nav-link is-active">核心信仰</a>
+        <a href="#layers" class="nav-link">六个层次</a>
+        <a href="#theses" class="nav-link">核心观点</a>
+        <a href="#brand" class="nav-link">个人品牌</a>
+        <a href="#slogans" class="nav-link">品牌口号</a>
+        <a href="#boundary" class="nav-link">创作边界</a>
+        <a href="#manifesto" class="nav-link">浓缩自白</a>
+      </nav>
+
+      <div class="mode-switch" role="radiogroup" aria-label="阅读模式切换">
+        <button type="button" role="radio" aria-checked="true" data-mode="full" class="mode-option is-active">含思考手记</button>
+        <button type="button" role="radio" aria-checked="false" data-mode="pure" class="mode-option">纯粹宣言</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 序幕与一、核心信仰 -->
+    <section class="opening-stage" id="creed">
+      <div class="container">
+        <div class="masthead-row">
+          <h1 class="document-title">方糖的核心创作哲学 V1.0</h1>
+        </div>
+
+        <div class="hero-creed-stage">
+          <h2 class="chapter-heading">一、核心信仰</h2>
+          <blockquote class="hero-display-quote">
+            <p>简单，是最好的。</p>
+          </blockquote>
+
+          <div class="editorial-grid editorial-grid--creed">
+            <div class="main-col">
+              <div class="prose-stack">
+                <p>我信奉简洁主义。</p>
+                <p>我相信，绝大多数事情都有更简单的解决办法，只是我们还没有找到。</p>
+                <p>我愿意花大量时间研究一件复杂的事情，然后用最简单的方式，把它分享给别人。</p>
+              </div>
+
+              <div class="cornerstone-plaque">
+                <p class="manifesto-callout">复杂留给自己，简单留给别人。</p>
+              </div>
+            </div>
+
+            <aside class="note-col margin-note" aria-label="思考手记">
+              <p>这句话，我尤其希望你保留。</p>
+            </aside>
+          </div>
+        </div>
+        <div class="chapter-evolution-slot" data-evolution-chapter="creed" hidden></div>
+      </div>
+    </section>
+
+    <!-- 二、简洁主义的六个层次 -->
+    <section class="chapter" id="layers">
+      <div class="container">
+        <div class="editorial-grid chapter-header-grid">
+          <div class="main-col">
+            <h2 class="chapter-heading">二、简洁主义的六个层次</h2>
+          </div>
+          <aside class="note-col margin-note" aria-label="思考手记">
+            <p>我觉得可以从你刚才提出的几个层次继续往下延伸。</p>
+          </aside>
+        </div>
+
+        <div class="layers-wrap">
+          <table class="layers-table">
+            <thead>
+              <tr>
+                <th scope="col">层次</th>
+                <th scope="col">我们相信什么</th>
+                <th scope="col">实际体现</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row" class="layer-name">思考简单</th>
+                <td>找到事情的本质</td>
+                <td>一个问题抓住一个关键矛盾</td>
+              </tr>
+              <tr>
+                <th scope="row" class="layer-name">内容简单</th>
+                <td>一次讲明白一件事</td>
+                <td>一条作品解决一个具体问题</td>
+              </tr>
+              <tr>
+                <th scope="row" class="layer-name">表达简单</th>
+                <td>让普通人听得懂</td>
+                <td>少术语，多举例，说人话</td>
+              </tr>
+              <tr>
+                <th scope="row" class="layer-name">教程简单</th>
+                <td>让别人容易上手</td>
+                <td>能三步完成，就不讲十步</td>
+              </tr>
+              <tr>
+                <th scope="row" class="layer-name">使用简单</th>
+                <td>降低实际操作成本</td>
+                <td>能一句话解决，就不用复杂提示词</td>
+              </tr>
+              <tr class="layer-row--system">
+                <th scope="row" class="layer-name">系统简单</th>
+                <td>让好方法能够长期坚持</td>
+                <td>减少重复劳动和不必要的选择</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <aside class="margin-note margin-note--system" aria-label="思考手记">
+            <p>最后一层很重要，因为它已经超出了 GPT 教程，进入了你的工作和生活方式。</p>
+          </aside>
+        </div>
+        <div class="chapter-evolution-slot" data-evolution-chapter="layers" hidden></div>
+      </div>
+    </section>
+
+    <!-- 三、你未来可以反复论证的核心观点 -->
+    <section class="chapter chapter--tinted" id="theses">
+      <div class="container">
+        <div class="editorial-grid chapter-header-grid">
+          <div class="main-col">
+            <h2 class="chapter-heading">三、你未来可以反复论证的核心观点</h2>
+          </div>
+          <aside class="note-col margin-note" aria-label="思考手记">
+            <p>你刚才提到，一个人能够从不同角度反复论证同一个观点，非常了不起。</p>
+            <p>那么你完全可以围绕下面这些观点，持续创作。</p>
+          </aside>
+        </div>
+
+        <div class="filter-bar">
+          <div class="segmented-filter" role="radiogroup" aria-label="核心观点筛选">
+            <button type="button" role="radio" aria-checked="true" data-filter="all" class="filter-option is-active">全部观点</button>
+            <button type="button" role="radio" aria-checked="false" data-filter="1" class="filter-option">观点一</button>
+            <button type="button" role="radio" aria-checked="false" data-filter="2" class="filter-option">观点二</button>
+            <button type="button" role="radio" aria-checked="false" data-filter="3" class="filter-option">观点三</button>
+            <button type="button" role="radio" aria-checked="false" data-filter="4" class="filter-option">观点四</button>
+            <button type="button" role="radio" aria-checked="false" data-filter="5" class="filter-option">观点五</button>
+          </div>
+          <p class="filter-hint">点击任意选题可直接复制，作为日常创作起点</p>
+        </div>
+
+        <div class="theses-list">
+          <!-- 观点一 -->
+          <article class="thesis-item" data-thesis="1">
+            <div class="thesis-title-col">
+              <h3 class="thesis-heading">观点一：普通人用 AI，应该越来越简单</h3>
+            </div>
+            <div class="thesis-topics-col">
+              <ul class="topic-list">
+                <li class="topic-item" tabindex="0" role="button" aria-label="复制选题：为什么学了那么多提示词，反而越来越不会用 GPT？">
+                  <span class="topic-text">为什么学了那么多提示词，反而越来越不会用 GPT？</span>
+                  <span class="copy-feedback" aria-hidden="true">复制选题</span>
+                </li>
+                <li class="topic-item" tabindex="0" role="button" aria-label="复制选题：我觉得很多人把 GPT 用复杂了。">
+                  <span class="topic-text">我觉得很多人把 GPT 用复杂了。</span>
+                  <span class="copy-feedback" aria-hidden="true">复制选题</span>
+                </li>
+                <li class="topic-item" tabindex="0" role="button" aria-label="复制选题：如果使用 AI 之前需要先学一个月 AI，那一定有什么地方值得重新思考。">
+                  <span class="topic-text">如果使用 AI 之前需要先学一个月 AI，那一定有什么地方值得重新思考。</span>
+                  <span class="copy-feedback" aria-hidden="true">复制选题</span>
+                </li>
+                <li class="topic-item" tabindex="0" role="button" aria-label="复制选题：一个好的 AI 工具，应该让你少学一样东西。">
+                  <span class="topic-text">一个好的 AI 工具，应该让你少学一样东西。</span>
+                  <span class="copy-feedback" aria-hidden="true">复制选题</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 观点二 -->
+          <article class="thesis-item" data-thesis="2">
+            <div class="thesis-title-col">
+              <h3 class="thesis-heading">观点二：真正理解一件事情的人，有能力把它讲简单</h3>
+            </div>
+            <div class="thesis-topics-col">
+              <ul class="topic-list">
+                <li class="topic-item" tabindex="0" role="button" aria-label="复制选题：为什么有些 AI 教程看完之后，还是不知道怎么操作？">
+                  <span class="topic-text">为什么有些 AI 教程看完之后，还是不知道怎么操作？</span>
+                  <span class="copy-feedback" aria-hidden="true">复制选题</span>
+                </li>
+                <li class="topic-item" tabindex="0" role="button" aria-label="复制选题：我越来越喜欢那些三分钟就能把一件事情讲明白的人。">
+                  <span class="topic-text">我越来越喜欢那些三分钟就能把一件事情讲明白的人。</span>
+                  <span class="copy-feedback" aria-hidden="true">复制选题</span>
+                </li>
+                <li class="topic-item" tabindex="0" role="button" aria-label="复制选题：判断自己有没有学会一个 GPT 功能，我会试着把它讲给完全不了解的人听。">
+                  <span class="topic-text">判断自己有没有学会一个 GPT 功能，我会试着把它讲给完全不了解的人听。</span>
+                  <span class="copy-feedback" aria-hidden="true">复制选题</span>
+                </li>
+                <li class="topic-item" tabindex="0" role="button" aria-label="复制选题：把一个小时的教程压缩成一分钟，需要付出多少努力？">
+                  <span class="topic-text">把一个小时的教程压缩成一分钟，需要付出多少努力？</span>
+                  <span class="copy-feedback" aria-hidden="true">复制选题</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 观点三 -->
+          <article class="thesis-item thesis-item--column" data-thesis="3">
+            <div class="thesis-title-col">
+              <h3 class="thesis-heading">观点三：能用一句话解决的问题，为什么要写五百字提示词？</h3>
+              <aside class="margin-note margin-note--inline" aria-label="思考手记">
+                <p>这个方向甚至可以成为你的长期栏目。</p>
+              </aside>
+            </div>
+            <div class="thesis-topics-col">
+              <ul class="topic-list">
+                <li class="topic-item" tabindex="0" role="button" aria-label="复制选题：一个500字的提示词，我试着把它删到30个字。">
+                  <span class="topic-text">一个500字的提示词，我试着把它删到30个字。</span>
+                  <span class="copy-feedback" aria-hidden="true">复制选题</span>
+                </li>
+                <li class="topic-item" tabindex="0" role="button" aria-label="复制选题：同一个任务，专业提示词和大白话到底差多少？">
+                  <span class="topic-text">同一个任务，专业提示词和大白话到底差多少？</span>
+                  <span class="copy-feedback" aria-hidden="true">复制选题</span>
+                </li>
+                <li class="topic-item" tabindex="0" role="button" aria-label="复制选题：我把网上收藏的提示词删掉一半，看看效果有什么变化。">
+                  <span class="topic-text">我把网上收藏的提示词删掉一半，看看效果有什么变化。</span>
+                  <span class="copy-feedback" aria-hidden="true">复制选题</span>
+                </li>
+                <li class="topic-item" tabindex="0" role="button" aria-label="复制选题：GPT 到底需要我们把话说得多复杂？">
+                  <span class="topic-text">GPT 到底需要我们把话说得多复杂？</span>
+                  <span class="copy-feedback" aria-hidden="true">复制选题</span>
+                </li>
+              </ul>
+              <aside class="margin-note margin-note--experiment" aria-label="思考手记">
+                <p>每次都通过真实实验来回答。</p>
+              </aside>
+            </div>
+          </article>
+
+          <!-- 观点四 -->
+          <article class="thesis-item" data-thesis="4">
+            <div class="thesis-title-col">
+              <h3 class="thesis-heading">观点四：AI 应该减少人的负担</h3>
+            </div>
+            <div class="thesis-topics-col">
+              <ul class="topic-list">
+                <li class="topic-item" tabindex="0" role="button" aria-label="复制选题：为了节省10分钟，我花了3个小时搭建自动化。">
+                  <span class="topic-text">为了节省10分钟，我花了3个小时搭建自动化。</span>
+                  <span class="copy-feedback" aria-hidden="true">复制选题</span>
+                </li>
+                <li class="topic-item" tabindex="0" role="button" aria-label="复制选题：我越来越警惕那些让我变得更忙的效率工具。">
+                  <span class="topic-text">我越来越警惕那些让我变得更忙的效率工具。</span>
+                  <span class="copy-feedback" aria-hidden="true">复制选题</span>
+                </li>
+                <li class="topic-item" tabindex="0" role="button" aria-label="复制选题：有些事情，直接自己做比让 GPT 做快多了。">
+                  <span class="topic-text">有些事情，直接自己做比让 GPT 做快多了。</span>
+                  <span class="copy-feedback" aria-hidden="true">复制选题</span>
+                </li>
+                <li class="topic-item" tabindex="0" role="button" aria-label="复制选题：我为什么开始减少自己使用的 AI 工具？">
+                  <span class="topic-text">我为什么开始减少自己使用的 AI 工具？</span>
+                  <span class="copy-feedback" aria-hidden="true">复制选题</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 观点五 -->
+          <article class="thesis-item" data-thesis="5">
+            <div class="thesis-title-col">
+              <h3 class="thesis-heading">观点五：简单的方法，更容易长期坚持</h3>
+            </div>
+            <div class="thesis-topics-col">
+              <ul class="topic-list">
+                <li class="topic-item" tabindex="0" role="button" aria-label="复制选题：每天发40条帖子，我为什么最后决定只做一个小时？">
+                  <span class="topic-text">每天发40条帖子，我为什么最后决定只做一个小时？</span>
+                  <span class="copy-feedback" aria-hidden="true">复制选题</span>
+                </li>
+                <li class="topic-item" tabindex="0" role="button" aria-label="复制选题：我给自己做了一个创作系统，最后却一直在删功能。">
+                  <span class="topic-text">我给自己做了一个创作系统，最后却一直在删功能。</span>
+                  <span class="copy-feedback" aria-hidden="true">复制选题</span>
+                </li>
+                <li class="topic-item" tabindex="0" role="button" aria-label="复制选题：一个每天都能执行的普通方案，到底能走多远？">
+                  <span class="topic-text">一个每天都能执行的普通方案，到底能走多远？</span>
+                  <span class="copy-feedback" aria-hidden="true">复制选题</span>
+                </li>
+                <li class="topic-item" tabindex="0" role="button" aria-label="复制选题：我开始接受自己是一个精力有限的普通人。">
+                  <span class="topic-text">我开始接受自己是一个精力有限的普通人。</span>
+                  <span class="copy-feedback" aria-hidden="true">复制选题</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <aside class="margin-note margin-note--chapter-foot" aria-label="思考手记">
+          <p>这些都是你可以持续探索的命题，而且与你的真实经历高度相关。</p>
+        </aside>
+        <div class="chapter-evolution-slot" data-evolution-chapter="theses" hidden></div>
+      </div>
+    </section>
+
+    <!-- 四、重新梳理你的个人品牌 -->
+    <section class="chapter" id="brand">
+      <div class="container">
+        <h2 class="chapter-heading">四、重新梳理你的个人品牌</h2>
+
+        <div class="brand-dual-stage">
+          <div class="brand-ledger-col">
+            <aside class="margin-note margin-note--above" aria-label="思考手记">
+              <p>现在我们可以把你的定位分成四个层次。</p>
+            </aside>
+
+            <table class="brand-table">
+              <thead>
+                <tr>
+                  <th scope="col">层次</th>
+                  <th scope="col">定位</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">你是谁</th>
+                  <td class="brand-identity-strong">方糖</td>
+                </tr>
+                <tr>
+                  <th scope="row">你擅长什么</th>
+                  <td>GPT 教程与真实用法展示</td>
+                </tr>
+                <tr>
+                  <th scope="row">你有什么特点</th>
+                  <td>能把复杂的东西讲得特别简单</td>
+                </tr>
+                <tr>
+                  <th scope="row">你相信什么</th>
+                  <td class="brand-identity-strong">简单，是最好的</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="brand-voice-col">
+            <aside class="margin-note margin-note--above" aria-label="思考手记">
+              <p>未来我希望别人这样介绍你。</p>
+            </aside>
+
+            <blockquote class="word-of-mouth-quote">
+              <p>你想学 GPT？</p>
+              <p>去看看方糖。</p>
+              <p>他特别喜欢把复杂的东西搞简单，而且讲得真的很明白。</p>
+            </blockquote>
+
+            <aside class="margin-note margin-note--below" aria-label="思考手记">
+              <p>这个介绍比单纯的「他是一个很懂 GPT 的博主」更有辨识度。</p>
+            </aside>
+          </div>
+        </div>
+        <div class="chapter-evolution-slot" data-evolution-chapter="brand" hidden></div>
+      </div>
+    </section>
+
+    <!-- 五、甚至可以成为你的品牌口号 -->
+    <section class="chapter chapter--tinted" id="slogans">
+      <div class="container">
+        <div class="editorial-grid chapter-header-grid">
+          <div class="main-col">
+            <h2 class="chapter-heading">五、甚至可以成为你的品牌口号</h2>
+          </div>
+          <aside class="note-col margin-note" aria-label="思考手记">
+            <p>我给你想了几个方向。</p>
+          </aside>
+        </div>
+
+        <div class="slogan-matrix">
+          <div class="slogan-cell">
+            <p class="slogan-direction">方向一｜个人信仰</p>
+            <blockquote class="slogan-line"><p>简单，是最好的。</p></blockquote>
+          </div>
+
+          <div class="slogan-cell">
+            <p class="slogan-direction">方向二｜创作者的承诺</p>
+            <blockquote class="slogan-line"><p>复杂留给我，简单留给你。</p></blockquote>
+          </div>
+
+          <div class="slogan-cell">
+            <p class="slogan-direction">方向三｜最直接的用户价值</p>
+            <blockquote class="slogan-line"><p>让 GPT 更好用一点。</p></blockquote>
+          </div>
+
+          <div class="slogan-cell">
+            <p class="slogan-direction">方向四｜个人性格</p>
+            <blockquote class="slogan-line"><p>一个热衷于把复杂事情搞简单的人。</p></blockquote>
+          </div>
+
+          <div class="slogan-cell slogan-cell--featured">
+            <p class="slogan-direction">方向五｜长期探索</p>
+            <blockquote class="slogan-line"><p>我相信，一定还有更简单的办法。</p></blockquote>
+          </div>
+
+          <div class="slogan-cell">
+            <p class="slogan-direction">方向六｜结合你原来的账号</p>
+            <blockquote class="slogan-line"><p>AI 不难用，方糖讲得懂。</p></blockquote>
+          </div>
+        </div>
+
+        <div class="chosen-slogan-stage">
+          <aside class="margin-note" aria-label="思考手记">
+            <p>我个人最喜欢第五个。</p>
+          </aside>
+          <p class="manifesto-callout chosen-slogan-callout">我相信，一定还有更简单的办法。</p>
+          <aside class="margin-note" aria-label="思考手记">
+            <p>它有好奇心，有探索欲，有个人性格，也给未来无数次实验留下了空间。</p>
+          </aside>
+        </div>
+        <div class="chapter-evolution-slot" data-evolution-chapter="slogans" hidden></div>
+      </div>
+    </section>
+
+    <!-- 六、但有一条边界，我希望我们永远记住 -->
+    <section class="chapter chapter--dark" id="boundary">
+      <div class="container">
+        <h2 class="chapter-heading">六、但有一条边界，我希望我们永远记住</h2>
+
+        <p class="manifesto-callout boundary-declaration">简洁主义不等于浅薄。</p>
+
+        <div class="boundary-dual-stage">
+          <div class="boundary-principles">
+            <div class="prose-stack">
+              <p>有些事情需要讲十分钟，就老老实实讲十分钟。</p>
+              <p>有些任务需要复杂的提示词，就保留必要的复杂度。</p>
+              <p>有些实验最后发现，简单的方法确实不如复杂的方法，也坦然把结果分享出来。</p>
+            </div>
+
+            <p class="boundary-core-pursuit">你要追求的是，在保留效果、准确性和真正价值的前提下，尽可能降低理解和使用成本。</p>
+          </div>
+
+          <div class="boundary-post-specimen">
+            <aside class="margin-note margin-note--dark" aria-label="思考手记">
+              <p>甚至有一天，你可以专门发一条内容：</p>
+            </aside>
+
+            <blockquote class="candid-post-quote">
+              <p>作为一个简洁主义的忠实拥趸，我今天不得不承认。</p>
+              <p>这件事，真的不能再简单了。</p>
+              <p>我试着删掉其中一个步骤，结果直接翻车了。</p>
+            </blockquote>
+
+            <aside class="margin-note margin-note--dark" aria-label="思考手记">
+              <p>这同样是在践行你的创作哲学。</p>
+            </aside>
+          </div>
+        </div>
+        <div class="chapter-evolution-slot chapter-evolution-slot--dark" data-evolution-chapter="boundary" hidden></div>
+      </div>
+    </section>
+
+    <!-- 终章：归档说明与浓缩自白 -->
+    <section class="chapter chapter--closing" id="manifesto">
+      <div class="container">
+        <aside class="margin-note archive-note" aria-label="版本归档与过渡手记">
+          <p>我已经把你今天提出的简洁主义方向追加到了 <a href="file:///Users/curry/Documents/Codex/Codex长期记忆/方法论/工作/GPT创作理念.md" class="archive-link">GPT 创作理念长期记忆</a>，保留了之前的版本，网站暂时没有修改。</p>
+          <p>最后，我想把我们目前积累的所有理念，浓缩成下面这几句话。</p>
+        </aside>
+
+        <blockquote class="closing-manifesto">
+          <p class="closing-manifesto__anchor">我叫方糖，是一个简洁主义的忠实拥趸。</p>
+          <p>对世界保持好奇，对别人保持兴趣。</p>
+          <p>我喜欢研究 GPT，也喜欢把复杂的东西讲简单。</p>
+          <p>我愿意花很多时间，帮别人节省一点时间。</p>
+          <p class="closing-manifesto__anchor">因为我始终相信，一定还有更简单的办法。</p>
+        </blockquote>
+        <div class="chapter-evolution-slot" data-evolution-chapter="manifesto" hidden></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>方糖的核心创作哲学 V1.0</p>
+      <p class="footer-meta">2026.12.24 · 复杂留给自己，简单留给别人</p>
+    </div>
+  </footer>
+
+  <button
+    type="button"
+    class="quick-note-trigger"
+    id="quick-note-trigger"
+    aria-haspopup="dialog"
+    aria-expanded="false"
+    aria-controls="quick-note-drawer"
+  >
+    <span class="quick-note-plus" aria-hidden="true">+</span>
+    <span>记一笔新理解</span>
+  </button>
+
+  <div class="note-drawer-backdrop" id="note-drawer-backdrop" hidden></div>
+
+  <aside
+    class="note-drawer"
+    id="quick-note-drawer"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="drawer-title"
+    hidden
+  >
+    <div class="drawer-header">
+      <h2 class="drawer-title" id="drawer-title">记一笔新理解</h2>
+      <button type="button" class="drawer-close" id="drawer-close-btn" aria-label="关闭速记抽屉">×</button>
+    </div>
+
+    <form class="drawer-form" id="drawer-note-form" novalidate>
+      <div class="drawer-field">
+        <label class="control-label" for="drawer-chapter">关联当前阅读章节</label>
+        <select id="drawer-chapter" class="clean-select clean-select--full">
+          <option value="">不限章节</option>
+          <option value="creed">一、核心信仰</option>
+          <option value="layers">二、六个层次</option>
+          <option value="theses">三、核心观点</option>
+          <option value="brand">四、个人品牌</option>
+          <option value="slogans">五、品牌口号</option>
+          <option value="boundary">六、创作边界</option>
+          <option value="manifesto">浓缩自白</option>
+        </select>
+      </div>
+
+      <div class="drawer-field">
+        <span class="control-label" id="drawer-type-label">演化类型</span>
+        <div class="segmented-filter segmented-filter--full" role="radiogroup" aria-labelledby="drawer-type-label" id="drawer-type-group">
+          <button type="button" role="radio" aria-checked="true" data-type="insight" class="filter-option is-active">新体悟</button>
+          <button type="button" role="radio" aria-checked="false" data-type="experiment" class="filter-option">真实实验</button>
+          <button type="button" role="radio" aria-checked="false" data-type="upgrade" class="filter-option">理念升级</button>
+        </div>
+      </div>
+
+      <div class="drawer-field drawer-field--grow">
+        <label class="control-label" for="drawer-content">此刻的新理解或实验想法</label>
+        <textarea
+          id="drawer-content"
+          class="composer-textarea drawer-textarea"
+          rows="6"
+          placeholder="写下今天对「简单」的新理解、真实实验或理念修正……"
+          required
+        ></textarea>
+      </div>
+
+      <label class="milestone-checkbox">
+        <input type="checkbox" id="drawer-milestone" />
+        <span>标记为重要升级（沉淀下一版宪章骨架）</span>
+      </label>
+
+      <div class="drawer-footer">
+        <span class="shortcut-hint" aria-hidden="true">Cmd/Ctrl + Enter</span>
+        <button type="submit" class="primary-btn" id="drawer-submit-btn">记录这一笔</button>
+      </div>
+
+      <div class="drawer-feedback" id="drawer-feedback" role="status" aria-live="polite" hidden></div>
+    </form>
+  </aside>
+
+  <script src="./notes-store.js"></script>
+  <script src="./script.js"></script>
+</body>
+</html>
