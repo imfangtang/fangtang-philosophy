@@ -10,8 +10,31 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./styles.css" />
+  <style>
+    #ft-hub-bar { position: fixed; top: 0; left: 0; right: 0; z-index: 140; height: 36px; background: rgba(240, 242, 246, 0.94); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid #DDE1E8; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", sans-serif; }
+    #ft-hub-bar .ft-hub-in { max-width: 72rem; height: 100%; margin: 0 auto; padding: 0 clamp(1.25rem, 4vw, 3rem); display: flex; align-items: center; gap: 6px; overflow-x: auto; scrollbar-width: none; }
+    #ft-hub-bar .ft-hub-in::-webkit-scrollbar { display: none; }
+    #ft-hub-bar .ft-hub-brand { font-size: 11.5px; font-weight: 600; color: #6B7280; letter-spacing: 0.04em; margin-right: 6px; white-space: nowrap; flex-shrink: 0; }
+    #ft-hub-bar a.ft-hub-tab { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 999px; font-size: 12px; font-weight: 500; color: #4E5460; text-decoration: none; border: 1px solid transparent; white-space: nowrap; flex-shrink: 0; transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease; }
+    #ft-hub-bar a.ft-hub-tab:hover { background: rgba(17, 19, 24, 0.05); color: #111318; }
+    #ft-hub-bar a.ft-hub-tab[aria-current="page"] { background: #FFFFFF; color: #111318; font-weight: 600; border-color: #CFD5E0; box-shadow: 0 1px 2px rgba(17, 19, 24, 0.06); }
+    #ft-hub-bar .ft-hub-dot { width: 7px; height: 7px; border-radius: 50%; flex-shrink: 0; }
+    .site-header { top: 36px !important; }
+    body.page-charter { padding-top: 36px; }
+    @media (max-width: 600px) { #ft-hub-bar .ft-hub-brand { display: none; } }
+  </style>
 </head>
 <body class="page-charter" data-reading-mode="full">
+  <nav id="ft-hub-bar" aria-label="方糖工作台切换">
+    <div class="ft-hub-in">
+      <span class="ft-hub-brand">方糖工作台</span>
+      <a class="ft-hub-tab" href="https://imfangtang.github.io/fangtang-philosophy/" aria-current="page"><span class="ft-hub-dot" style="background:#3730A3;"></span>总纲</a>
+      <a class="ft-hub-tab" href="https://imfangtang.github.io/x-week-52/"><span class="ft-hub-dot" style="background:#18181B;"></span>X</a>
+      <a class="ft-hub-tab" href="https://imfangtang.github.io/douyin-gpt-wall/"><span class="ft-hub-dot" style="background:#C9761A;"></span>抖音图文</a>
+      <a class="ft-hub-tab" href="https://imfangtang.github.io/gpt-video-studio/"><span class="ft-hub-dot" style="background:#D9483B;"></span>抖音视频台</a>
+      <a class="ft-hub-tab" href="https://imfangtang.github.io/codex-course-wall/"><span class="ft-hub-dot" style="background:#12634F;"></span>课程</a>
+    </div>
+  </nav>
   <header class="site-header" id="site-header">
     <div class="header-inner">
       <div class="header-brand-group">
