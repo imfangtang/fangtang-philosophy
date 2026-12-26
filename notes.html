@@ -3,15 +3,38 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>方糖 · 演化留言板</title>
+  <title>总纲 · 演化留言板</title>
   <meta name="description" content="记录方糖在 V1.0 核心创作哲学之后，对简洁主义的新体悟、真实实验与理念升级。" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23F8F9FB'/%3E%3Crect x='4' y='4' width='56' height='56' rx='13' fill='none' stroke='%231B3FB5' stroke-opacity='0.42' stroke-width='2'/%3E%3Cpath d='M32 14L47.5 23V41L32 50L16.5 41V23L32 14Z' fill='none' stroke='%231B3FB5' stroke-width='3.2' stroke-linejoin='round'/%3E%3Cpath d='M32 32L47.5 23M32 32L16.5 23M32 32V50' fill='none' stroke='%231B3FB5' stroke-width='2.6' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%233730A3'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='-apple-system,PingFang SC,sans-serif' font-size='34' font-weight='700' fill='%23FFFFFF'%3E%E6%80%BB%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./styles.css" />
+  <style>
+    #ft-hub-bar { position: fixed; top: 0; left: 0; right: 0; z-index: 140; height: 36px; background: rgba(240, 242, 246, 0.94); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid #DDE1E8; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", sans-serif; }
+    #ft-hub-bar .ft-hub-in { max-width: 72rem; height: 100%; margin: 0 auto; padding: 0 clamp(1.25rem, 4vw, 3rem); display: flex; align-items: center; gap: 6px; overflow-x: auto; scrollbar-width: none; }
+    #ft-hub-bar .ft-hub-in::-webkit-scrollbar { display: none; }
+    #ft-hub-bar .ft-hub-brand { font-size: 11.5px; font-weight: 600; color: #6B7280; letter-spacing: 0.04em; margin-right: 6px; white-space: nowrap; flex-shrink: 0; }
+    #ft-hub-bar a.ft-hub-tab { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 999px; font-size: 12px; font-weight: 500; color: #4E5460; text-decoration: none; border: 1px solid transparent; white-space: nowrap; flex-shrink: 0; transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease; }
+    #ft-hub-bar a.ft-hub-tab:hover { background: rgba(17, 19, 24, 0.05); color: #111318; }
+    #ft-hub-bar a.ft-hub-tab[aria-current="page"] { background: #FFFFFF; color: #111318; font-weight: 600; border-color: #CFD5E0; box-shadow: 0 1px 2px rgba(17, 19, 24, 0.06); }
+    #ft-hub-bar .ft-hub-dot { width: 7px; height: 7px; border-radius: 50%; flex-shrink: 0; }
+    .site-header { top: 36px !important; }
+    body.page-notes { padding-top: 36px; }
+    @media (max-width: 600px) { #ft-hub-bar .ft-hub-brand { display: none; } }
+  </style>
 </head>
 <body class="page-notes">
+  <nav id="ft-hub-bar" aria-label="方糖工作台切换">
+    <div class="ft-hub-in">
+      <span class="ft-hub-brand">方糖工作台</span>
+      <a class="ft-hub-tab" href="https://imfangtang.github.io/fangtang-philosophy/" aria-current="page"><span class="ft-hub-dot" style="background:#3730A3;"></span>总纲</a>
+      <a class="ft-hub-tab" href="https://imfangtang.github.io/x-week-52/"><span class="ft-hub-dot" style="background:#18181B;"></span>X</a>
+      <a class="ft-hub-tab" href="https://imfangtang.github.io/douyin-gpt-wall/"><span class="ft-hub-dot" style="background:#C9761A;"></span>抖音图文</a>
+      <a class="ft-hub-tab" href="https://imfangtang.github.io/gpt-video-studio/"><span class="ft-hub-dot" style="background:#D9483B;"></span>抖音视频台</a>
+      <a class="ft-hub-tab" href="https://imfangtang.github.io/codex-course-wall/"><span class="ft-hub-dot" style="background:#12634F;"></span>课程</a>
+    </div>
+  </nav>
   <header class="site-header" id="site-header">
     <div class="header-inner">
       <div class="header-brand-group">
